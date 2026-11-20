@@ -70,7 +70,9 @@ const rarities=[
   {name:"Soulmates",rate:800,weightRange:[165,190]},
   {name:"Costume",rate:825,weightRange:[170,195]},
   {name:"Host",rate:850,weightRange:[175,200]},
-  {name:"Musician",rate:770,weightRange:[150,170]}
+  {name:"Musician",rate:770,weightRange:[150,170]},
+  {name:"Sleepy",rate:812,weightRange:[167,192]},
+  {name:"Gloomy",rate:875,weightRange:[180,205]}
 ];
 rarities.sort((a,b)=>(a.rate??Infinity)-(b.rate??Infinity));
 const packPool=[
@@ -1140,7 +1142,47 @@ const packPool=[
   {pack:"Musician",idol:"Musician Martin",group:"CORTIS",rarity:"Musician"},
   {pack:"Musician",idol:"Musician Huening Kai",group:"TXT",rarity:"Musician"},
   {pack:"Musician",idol:"Musician Winter",group:"aespa",rarity:"Musician"},
-  {pack:"Musician",idol:"Musician Anton",group:"RIIZE",rarity:"Musician"}
+  {pack:"Musician",idol:"Musician Anton",group:"RIIZE",rarity:"Musician"},
+  {pack:"Sleepy",idol:"Pajama Seeun",group:"STAYC",rarity:"Sleepy"},
+  {pack:"Sleepy",idol:"Pajama Kyungmin",group:"TWS",rarity:"Sleepy"},
+  {pack:"Sleepy",idol:"Pajama Eunseok",group:"RIIZE",rarity:"Sleepy"},
+  {pack:"Sleepy",idol:"Pajama Vernon",group:"SEVENTEEN",rarity:"Sleepy"},
+  {pack:"Sleepy",idol:"Pajama Woonhak",group:"BOYNEXTDOOR",rarity:"Sleepy"},
+  {pack:"Sleepy",idol:"Pajama Haechan",group:"NCT",rarity:"Sleepy"},
+  {pack:"Sleepy",idol:"Pajama Jaemin",group:"NCT DREAM",rarity:"Sleepy"},
+  {pack:"Sleepy",idol:"Pajama Jungwon",group:"ENHYPEN",rarity:"Sleepy"},
+  {pack:"Sleepy",idol:"Pajama Yuha",group:"Hearts2Hearts",rarity:"Sleepy"},
+  {pack:"Sleepy",idol:"Pajama Sunoo",group:"ENHYPEN",rarity:"Sleepy"},
+  {pack:"Sleepy",idol:"Pajama Yena",group:"Solo",rarity:"Sleepy"},
+  {pack:"Sleepy",idol:"Pajama Felix",group:"Stray Kids",rarity:"Sleepy"},
+  {pack:"Sleepy",idol:"Pajama Beomgyu",group:"TXT",rarity:"Sleepy"},
+  {pack:"Sleepy",idol:"Pajama Minju",group:"ILLIT",rarity:"Sleepy"},
+  {pack:"Sleepy",idol:"Pajama Haewon",group:"NMIXX",rarity:"Sleepy"},
+  {pack:"Sleepy",idol:"Pajama Anna",group:"MEOVV",rarity:"Sleepy"},
+  {pack:"Sleepy",idol:"Pajama Leeseo",group:"IVE",rarity:"Sleepy"},
+  {pack:"Sleepy",idol:"Pajama Hanni",group:"NewJeans",rarity:"Sleepy"},
+  {pack:"Sleepy",idol:"Pajama Danielle",group:"NewJeans",rarity:"Sleepy"},
+  {pack:"Sleepy",idol:"Pajama Wonhee",group:"ILLIT",rarity:"Sleepy"},
+  {pack:"Gloomy",idol:"Emo Asa",group:"BABYMONSTER",rarity:"Gloomy"},
+  {pack:"Gloomy",idol:"Emo Ahyeon",group:"BABYMONSTER",rarity:"Gloomy"},
+  {pack:"Gloomy",idol:"Emo Yunjin",group:"LE SSERAFIM",rarity:"Gloomy"},
+  {pack:"Gloomy",idol:"Emo Sunghoon",group:"ENHYPEN",rarity:"Gloomy"},
+  {pack:"Gloomy",idol:"Emo Taesan",group:"BOYNEXTDOOR",rarity:"Gloomy"},
+  {pack:"Gloomy",idol:"Emo Wonbin",group:"RIIZE",rarity:"Gloomy"},
+  {pack:"Gloomy",idol:"Emo Ella",group:"MEOVV",rarity:"Gloomy"},
+  {pack:"Gloomy",idol:"Emo Taeyong",group:"NCT",rarity:"Gloomy"},
+  {pack:"Gloomy",idol:"Emo Jay",group:"ENHYPEN",rarity:"Gloomy"},
+  {pack:"Gloomy",idol:"Emo Yunho",group:"ATEEZ",rarity:"Gloomy"},
+  {pack:"Gloomy",idol:"Emo Hyunjin",group:"Stray Kids",rarity:"Gloomy"},
+  {pack:"Gloomy",idol:"Emo Yeonjun",group:"TXT",rarity:"Gloomy"},
+  {pack:"Gloomy",idol:"Emo Hongjoong",group:"ATEEZ",rarity:"Gloomy"},
+  {pack:"Gloomy",idol:"Emo Seulgi",group:"Red Velvet",rarity:"Gloomy"},
+  {pack:"Gloomy",idol:"Emo Minnie",group:"(G)I-DLE",rarity:"Gloomy"},
+  {pack:"Gloomy",idol:"Emo Ryujin",group:"ITZY",rarity:"Gloomy"},
+  {pack:"Gloomy",idol:"Emo Shuhua",group:"(G)I-DLE",rarity:"Gloomy"},
+  {pack:"Gloomy",idol:"Emo Karina",group:"aespa",rarity:"Gloomy"},
+  {pack:"Gloomy",idol:"Emo Wooyoung",group:"ATEEZ",rarity:"Gloomy"},
+  {pack:"Gloomy",idol:"Emo Winter",group:"aespa",rarity:"Gloomy"}
 ];
 const grades=[["F",1],["E",1.1],["D",1.2],["C",1.3],["B",1.4],["A",1.5],["S",1.6],["X",1.8],["SS",1.9],["XX",2]];
 const recipes=[
