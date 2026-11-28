@@ -23,7 +23,10 @@ const mutations=[
   {name:"Starlight",value:5,status:"confirmed",color:"#f1c75b"},
   {name:"Ghostly",value:4,status:"confirmed",color:"#a9c6f5"},
   {name:"Hallow",value:3.5,status:"confirmed",color:"#d9ac73"},
-  {name:"Scarlet",value:5.5,status:"confirmed",color:"#e31b23"}
+  {name:"Scarlet",value:5.5,status:"confirmed",color:"#e31b23"},
+  {name:"Gingerbread",value:3.26,status:"confirmed",color:"#d97724"},
+  {name:"Frosted",value:5.2925,status:"confirmed",color:"#d7ebf5"},
+  {name:"Peppermint",value:4.6515,status:"confirmed",color:"#ff6b7a"}
 ];
 const rarities=[
   {name:"Common",rate:0.75,weightRange:[5,27.5]},
