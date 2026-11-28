@@ -1194,9 +1194,10 @@ const recipes=[
   [["Radiant","Blazing","Corrupted"],"Eclipse"],[["Iceborn","Moonlit","Corrupted"],"Pixelated"],
   [["Radiant","Moonlit","Crimson"],"Blossom"],[["Abyssal","Blazing","Moonlit"],"Cosmic"],
   [["Void","Crimson","Glitched"],"Hollow"],[["Moonlit","Blossom","Radiant"],"Starlight"],
-  [["Crimson","Hallow","Ghostly"],"Scarlet"]
+  [["Crimson","Hallow","Ghostly"],"Scarlet"],
+  [["Peppermint","Gingerbread"],"Frosted"]
 ];
 const combinations={
   normal:["Starlight","Hollow","Velvet","Crimson"],
-  festive:["Scarlet","Starlight","Ghostly","Hallow"]
+  festive:["Frosted","Starlight","Peppermint","Hollow"]
 };

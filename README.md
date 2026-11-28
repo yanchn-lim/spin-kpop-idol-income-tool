@@ -18,6 +18,6 @@ Open `index.html` in a browser. Keep `styles.css`, `data.js`, `app.js`, `planner
 
 In Fusion recipes, select the mutations already on the card and the types available for direct application. The planner searches reachable combinations with one to four slots and returns the highest multiplier. Equal multipliers use the fewest actions.
 
-The model permits one copy of each mutation, consumes fusion ingredients, and treats selected direct sources as unlimited repeat applications. Individual removal is optional and off by default. Selecting a crafted or event mutation as a direct source is an assumption that it can be applied directly. The festive preset adds Ghostly and Hallow, whose application rules remain unconfirmed. Quantities, application costs, and random outcomes are not modeled.
+The model permits one copy of each mutation, consumes fusion ingredients, and treats selected direct sources as unlimited repeat applications. Individual removal is optional and off by default. Selecting a crafted or event mutation as a direct source is an assumption that it can be applied directly. The festive preset adds Gingerbread and Peppermint, whose application rules remain unconfirmed. Quantities, application costs, and random outcomes are not modeled.
 
 The planner uses the locally bundled [Graphlib 4.0.7](https://github.com/dagrejs/graphlib) library and its [Dijkstra shortest-path algorithm](https://github.com/dagrejs/graphlib/wiki/API-Reference#algdijkstragraph-source-weightfn-edgefn). Its MIT license is included in `vendor/graphlib-LICENSE.txt`.

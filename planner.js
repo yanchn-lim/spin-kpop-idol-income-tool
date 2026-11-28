@@ -108,7 +108,7 @@ $("plannerUseCard").addEventListener("click",()=>{
 });
 $("plannerClearStart").addEventListener("click",()=>{clearChecks("plannerStart");invalidateMutationPlan()});
 $("plannerNormal").addEventListener("click",()=>{setPlannerSources(plannerBaseSources);invalidateMutationPlan()});
-$("plannerFestive").addEventListener("click",()=>{setPlannerSources([...plannerBaseSources,"Ghostly","Hallow"]);invalidateMutationPlan()});
+$("plannerFestive").addEventListener("click",()=>{setPlannerSources([...plannerBaseSources,"Gingerbread","Peppermint"]);invalidateMutationPlan()});
 $("plannerClearSources").addEventListener("click",()=>{clearChecks("plannerSource");invalidateMutationPlan()});
 $("plannerForm").addEventListener("submit",async event=>{
   event.preventDefault();

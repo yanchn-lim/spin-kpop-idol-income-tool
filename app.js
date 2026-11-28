@@ -97,6 +97,7 @@ $("hasVip").addEventListener("change",calculateTotalIncome);
 function renderMutationList(){
   const q=$("mutationSearch").value.trim().toLowerCase(),mode=document.querySelector('[name="mutationMode"]:checked').value;
   const list=mutations.filter(m=>(mode==="all"||m.status===mode)&&(!q||m.name.toLowerCase().includes(q)||(m.value!=null&&String(m.value).includes(q))));
+  list.sort((a,b)=>(b.value??-Infinity)-(a.value??-Infinity));
   const cards=list.map(m=>{
     const card=element("article","","mutation-card");
     const background=m.color;
