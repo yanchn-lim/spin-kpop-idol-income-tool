@@ -158,7 +158,8 @@ const searchablePacks=packPool.map(card=>({
 }));
 function renderPacks(){
   const q=normalizeSearch($("packSearch").value),queryWords=q.split(" ");
-  const list=searchablePacks.filter(({fields})=>!q||fields.some(field=>fuzzyMatch(field,q,queryWords))).map(({card})=>card);
+  const exactPack=searchablePacks.filter(({card})=>normalizeSearch(card.pack)===q);
+  const list=(exactPack.length?exactPack:searchablePacks.filter(({fields})=>!q||fields.some(field=>fuzzyMatch(field,q,queryWords)))).map(({card})=>card);
   const cards=list.map(card=>{
     const node=element("article","","pack-result");
     node.append(element("strong",card.idol),element("div",`${card.group} · ${card.rarity}`,"pack-meta"),element("div",`${card.pack} pack`,`pack-name ${packClass(card.pack)}`));
